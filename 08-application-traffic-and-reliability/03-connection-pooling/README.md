@@ -2,7 +2,7 @@
 
 > [!NOTE]
 >
-> **Section:** Computer Networking - [Source 1](https://youtu.be/bMUaTc1LZAg) , [Source 2](https://youtu.be/vhepBDb_F8M) , [System Design Lab](https://youtu.be/EZb0jMhP5as?si=d_YZBCUOrfSSzlFV)
+> **Section:** Computer Networking - [By Bankai Senpai](https://youtu.be/bMUaTc1LZAg) , [By Systemic Stack English](https://youtu.be/vhepBDb_F8M) , [By System Design Lab](https://youtu.be/EZb0jMhP5as?si=d_YZBCUOrfSSzlFV)
 > 
 >**Purpose:** Understand why opening database connections repeatedly is expensive, how a connection pool reuses them, how pool sizing and timeouts work, and how pooling protects an application and its database under load.
 
