@@ -30,7 +30,7 @@ The repository is organised into eight subject-based modules.
 | 08 | [Application Traffic & Reliability](./08-application-traffic-and-reliability/) | Proxies, reverse proxies, load balancing, connection pooling and timeouts |
 
 ---
-[Network Protocols ](./Mindmap/network-protocols-api-flow-4k_LE_upscale_precise.jpg.jpeg)
+[Network Protocols ](../Mindmap/network-protocols-api-flow-4k_LE_upscale_precise.jpg.jpeg)
 
 ## What You'll Learn
 
