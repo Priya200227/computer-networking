@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1320" viewBox="0 0 1900 1320">
+<defs>
+ <style>
+ .title{font:700 38px Arial,sans-serif;fill:#0f172a}.subtitle{font:18px Arial,sans-serif;fill:#475569}
+ .num{font:700 16px Arial,sans-serif;fill:#fff}.layerTitle{font:700 19px Arial,sans-serif;fill:#0f172a}
+ .layerSub{font:14px Arial,sans-serif;fill:#334155}.boxHead{font:700 14px Arial,sans-serif;fill:#334155;letter-spacing:1px}
+ .line{font:15px Arial,sans-serif;fill:#1e293b}.failure{font:14px Arial,sans-serif;fill:#7f1d1d}
+ .crossHead{font:700 15px Arial,sans-serif;fill:#7c2d12}.crossLine{font:13px Arial,sans-serif;fill:#431407}
+ .stripHead{font:700 19px Arial,sans-serif;fill:#0f172a}.stripBody{font:16px Arial,sans-serif;fill:#334155}
+ </style>
+</defs>
+<rect width="1900" height="1320" fill="#f8fafc"/>
+<text x="950" y="58" text-anchor="middle" class="title">Networking → HTTP → REST → FastAPI: Layered Revision Map</text>
+<text x="950" y="92" text-anchor="middle" class="subtitle">Read bottom-up to understand how connectivity becomes an API request; use the failure column to troubleshoot from the right layer.</text>
+<text x="145" y="160" text-anchor="middle" class="boxHead">LAYER</text>
+<text x="637" y="160" text-anchor="middle" class="boxHead">CORE CONCEPTS &amp; SUBTOPICS</text>
+<text x="1242" y="160" text-anchor="middle" class="boxHead">TYPICAL FAILURES / WHAT TO CHECK</text>
+<text x="1670" y="160" text-anchor="middle" class="boxHead">CROSS-CUTTING CONCERNS</text>
+<rect x="40" y="195" width="210" height="132" rx="15" fill="#f3d6ff" stroke="#a855f7" stroke-width="2.5"/>
+ <circle cx="62" cy="221" r="17" fill="#a855f7"/><text x="62" y="227" text-anchor="middle" class="num">6</text>
+ <text x="145" y="253" text-anchor="middle" class="layerTitle">FASTAPI</text>
+ <text x="145" y="283" text-anchor="middle" class="layerSub">Implementation</text>
+ <rect x="265" y="195" width="745" height="132" rx="15" fill="#f3d6ff" stroke="#a855f7" stroke-width="1.8"/>
+ <text x="288" y="223" class="boxHead">KEY IDEAS TO KNOW</text>
+ <text x="288" y="252" class="line">Routes: GET, POST, PUT, PATCH, DELETE; path and query parameters</text>
+ <text x="288" y="279" class="line">Pydantic request / response models, validation, status codes</text>
+ <text x="288" y="306" class="line">Dependency injection, SQLAlchemy sessions, authentication, OpenAPI docs</text>
+ <rect x="1025" y="195" width="435" height="132" rx="15" fill="#f3d6ff" stroke="#a855f7" stroke-width="1.8"/>
+ <text x="1048" y="223" class="boxHead">TYPICAL FAILURES / CHECKS</text>
+ <text x="1048" y="255" class="failure">422 validation errors • 500 unhandled exceptions</text>
+ <text x="1048" y="282" class="failure">404 missing route/resource • 405 wrong method</text>
+ <text x="1048" y="309" class="failure">Blocking I/O in async handlers • exhausted DB pool</text><rect x="40" y="336" width="210" height="132" rx="15" fill="#fbd5e6" stroke="#ec4899" stroke-width="2.5"/>
+ <circle cx="62" cy="362" r="17" fill="#ec4899"/><text x="62" y="368" text-anchor="middle" class="num">5</text>
+ <text x="145" y="394" text-anchor="middle" class="layerTitle">REST API DESIGN</text>
+ <text x="145" y="424" text-anchor="middle" class="layerSub">Architecture &amp; resource style</text>
+ <rect x="265" y="336" width="745" height="132" rx="15" fill="#fbd5e6" stroke="#ec4899" stroke-width="1.8"/>
+ <text x="288" y="364" class="boxHead">KEY IDEAS TO KNOW</text>
+ <text x="288" y="393" class="line">Resources and representations: /users, /orders, /users/{id}</text>
+ <text x="288" y="420" class="line">HTTP method semantics for CRUD; collection vs item URIs</text>
+ <text x="288" y="447" class="line">REST constraints: client-server, statelessness, cache, uniform interface, layered system</text>
+ <rect x="1025" y="336" width="435" height="132" rx="15" fill="#fbd5e6" stroke="#ec4899" stroke-width="1.8"/>
+ <text x="1048" y="364" class="boxHead">TYPICAL FAILURES / CHECKS</text>
+ <text x="1048" y="396" class="failure">Action-based or inconsistent URLs</text>
+ <text x="1048" y="423" class="failure">Wrong HTTP methods / status codes</text>
+ <text x="1048" y="450" class="failure">Inconsistent errors, pagination, CORS or versioning</text><rect x="40" y="477" width="210" height="132" rx="15" fill="#c9f2f5" stroke="#0891b2" stroke-width="2.5"/>
+ <circle cx="62" cy="503" r="17" fill="#0891b2"/><text x="62" y="509" text-anchor="middle" class="num">4</text>
+ <text x="145" y="535" text-anchor="middle" class="layerTitle">HTTP</text>
+ <text x="145" y="565" text-anchor="middle" class="layerSub">Application protocol</text>
+ <rect x="265" y="477" width="745" height="132" rx="15" fill="#c9f2f5" stroke="#0891b2" stroke-width="1.8"/>
+ <text x="288" y="505" class="boxHead">KEY IDEAS TO KNOW</text>
+ <text x="288" y="534" class="line">Request → response: method, URI, headers, body and status</text>
+ <text x="288" y="561" class="line">Headers: Content-Type, Accept, Authorization, Cache-Control, ETag</text>
+ <text x="288" y="588" class="line">HTTP/1.1, HTTP/2, HTTP/3; JSON message bodies</text>
+ <rect x="1025" y="477" width="435" height="132" rx="15" fill="#c9f2f5" stroke="#0891b2" stroke-width="1.8"/>
+ <text x="1048" y="505" class="boxHead">TYPICAL FAILURES / CHECKS</text>
+ <text x="1048" y="537" class="failure">400 / 422 – invalid request or validation</text>
+ <text x="1048" y="564" class="failure">401 / 403 – authentication / authorization</text>
+ <text x="1048" y="591" class="failure">404 – missing route • 5xx – server/upstream failure</text><rect x="40" y="618" width="210" height="132" rx="15" fill="#d4eaff" stroke="#2563eb" stroke-width="2.5"/>
+ <circle cx="62" cy="644" r="17" fill="#2563eb"/><text x="62" y="650" text-anchor="middle" class="num">3</text>
+ <text x="145" y="676" text-anchor="middle" class="layerTitle">TLS / TRUST</text>
+ <text x="145" y="706" text-anchor="middle" class="layerSub">Security</text>
+ <rect x="265" y="618" width="745" height="132" rx="15" fill="#d4eaff" stroke="#2563eb" stroke-width="1.8"/>
+ <text x="288" y="646" class="boxHead">KEY IDEAS TO KNOW</text>
+ <text x="288" y="675" class="line">HTTPS protects HTTP with TLS</text>
+ <text x="288" y="702" class="line">Certificates, certificate authorities and trust chains</text>
+ <text x="288" y="729" class="line">Hostname verification; TLS 1.2 / TLS 1.3 handshakes</text>
+ <rect x="1025" y="618" width="435" height="132" rx="15" fill="#d4eaff" stroke="#2563eb" stroke-width="1.8"/>
+ <text x="1048" y="646" class="boxHead">TYPICAL FAILURES / CHECKS</text>
+ <text x="1048" y="678" class="failure">Expired, self-signed or hostname-mismatched certificate</text>
+ <text x="1048" y="705" class="failure">TLS version / cipher mismatch</text>
+ <text x="1048" y="732" class="failure">Handshake failures • untrusted certificate chain</text><rect x="40" y="759" width="210" height="132" rx="15" fill="#ccf5e7" stroke="#059669" stroke-width="2.5"/>
+ <circle cx="62" cy="785" r="17" fill="#059669"/><text x="62" y="791" text-anchor="middle" class="num">2</text>
+ <text x="145" y="817" text-anchor="middle" class="layerTitle">TRANSPORT</text>
+ <text x="145" y="847" text-anchor="middle" class="layerSub">Reliable delivery</text>
+ <rect x="265" y="759" width="745" height="132" rx="15" fill="#ccf5e7" stroke="#059669" stroke-width="1.8"/>
+ <text x="288" y="787" class="boxHead">KEY IDEAS TO KNOW</text>
+ <text x="288" y="816" class="line">TCP: connection-oriented, ordered, reliable byte stream</text>
+ <text x="288" y="843" class="line">UDP: connectionless datagrams; lower overhead</text>
+ <text x="288" y="870" class="line">Ports, sockets, handshake, retransmission, flow and congestion control; QUIC</text>
+ <rect x="1025" y="759" width="435" height="132" rx="15" fill="#ccf5e7" stroke="#059669" stroke-width="1.8"/>
+ <text x="1048" y="787" class="boxHead">TYPICAL FAILURES / CHECKS</text>
+ <text x="1048" y="819" class="failure">Connection timeout / refused / reset</text>
+ <text x="1048" y="846" class="failure">Wrong port or service not listening</text>
+ <text x="1048" y="873" class="failure">QUIC unavailable → HTTP/3 may fall back to HTTP/2 or HTTP/1.1</text><rect x="40" y="900" width="210" height="132" rx="15" fill="#ffe7c2" stroke="#ea580c" stroke-width="2.5"/>
+ <circle cx="62" cy="926" r="17" fill="#ea580c"/><text x="62" y="932" text-anchor="middle" class="num">1</text>
+ <text x="145" y="958" text-anchor="middle" class="layerTitle">ADDRESSING &amp; NETWORK</text>
+ <text x="145" y="988" text-anchor="middle" class="layerSub">Find the destination</text>
+ <rect x="265" y="900" width="745" height="132" rx="15" fill="#ffe7c2" stroke="#ea580c" stroke-width="1.8"/>
+ <text x="288" y="928" class="boxHead">KEY IDEAS TO KNOW</text>
+ <text x="288" y="957" class="line">DNS resolves hostnames; IP addressing and CIDR identify networks</text>
+ <text x="288" y="984" class="line">Subnet, default gateway, routing table and longest-prefix match</text>
+ <text x="288" y="1011" class="line">MAC / ARP on local links; switches, VLANs and NAT</text>
+ <rect x="1025" y="900" width="435" height="132" rx="15" fill="#ffe7c2" stroke="#ea580c" stroke-width="1.8"/>
+ <text x="1048" y="928" class="boxHead">TYPICAL FAILURES / CHECKS</text>
+ <text x="1048" y="960" class="failure">DNS lookup failure or stale record</text>
+ <text x="1048" y="987" class="failure">No route, wrong subnet or gateway</text>
+ <text x="1048" y="1014" class="failure">ARP failure, firewall or network policy blocks traffic</text>
+<rect x="1480" y="195" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="221" class="crossHead">API CONTRACT</text>
+ <text x="1500" y="247" class="crossLine">Define resources, operations, request / response behaviour and compatibility.</text><rect x="1480" y="294" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="320" class="crossHead">JSON SCHEMAS</text>
+ <text x="1500" y="346" class="crossLine">Consistent field naming; stable request and response formats; reusable models.</text><rect x="1480" y="393" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="419" class="crossHead">AUTHENTICATION &amp; AUTHORIZATION</text>
+ <text x="1500" y="445" class="crossLine">Verify who the caller is; control what they can access (roles / scopes).</text><rect x="1480" y="492" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="518" class="crossHead">OPENAPI DOCUMENTATION</text>
+ <text x="1500" y="544" class="crossLine">Interactive docs; schemas, routes and status codes as a consumer contract.</text><rect x="1480" y="591" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="617" class="crossHead">LOGGING &amp; TRACING</text>
+ <text x="1500" y="643" class="crossLine">Request IDs, structured logs and trace context for debugging.</text><rect x="1480" y="690" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="716" class="crossHead">TIMEOUTS &amp; RETRIES</text>
+ <text x="1500" y="742" class="crossLine">Bound waits; retry only transient failures with limits and backoff.</text><rect x="1480" y="789" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="815" class="crossHead">CONNECTION POOLING</text>
+ <text x="1500" y="841" class="crossLine">Reuse database / service connections; size pools and avoid exhaustion.</text><rect x="1480" y="888" width="380" height="91" rx="13" fill="#fff0e9" stroke="#c2410c" stroke-width="1.6"/>
+ <text x="1500" y="914" class="crossHead">PROXY &amp; LOAD BALANCER</text>
+ <text x="1500" y="940" class="crossLine">TLS termination, routing and traffic distribution across app instances.</text>
+<rect x="40" y="1045" width="1820" height="105" rx="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="950" y="1085" text-anchor="middle" class="stripHead">Across HTTP + REST</text>
+<text x="950" y="1120" text-anchor="middle" class="stripBody">API contract  |  JSON schemas  |  authentication  |  OpenAPI  |  status codes  |  validation  |  error consistency</text>
+<rect x="40" y="1170" width="1820" height="105" rx="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="950" y="1210" text-anchor="middle" class="stripHead">Around the application</text>
+<text x="950" y="1245" text-anchor="middle" class="stripBody">Reverse proxy  |  load balancer  |  connection pool  |  timeouts  |  retries  |  logging  |  tracing  |  deployment network</text>
+</svg>

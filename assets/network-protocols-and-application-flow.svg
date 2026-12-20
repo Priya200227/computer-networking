@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1180" viewBox="0 0 1900 1180">
+<defs>
+ <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker>
+ <style>
+ .title{font:700 38px Arial,sans-serif;fill:#0f172a}.subtitle{font:18px Arial,sans-serif;fill:#475569}
+ .panel{font:700 22px Arial,sans-serif;fill:#0f172a}.h{font:700 18px Arial,sans-serif;fill:#0f172a}
+ .hDark{font:700 17px Arial,sans-serif;fill:#0f172a}.body{font:14px Arial,sans-serif;fill:#334155}
+ .smallDark{font:12px Arial,sans-serif;fill:#334155}.cellHead{font:700 14px Arial,sans-serif;fill:#0f172a}
+ .flowHead{font:700 18px Arial,sans-serif;fill:#0f172a}.flowBody{font:14px Arial,sans-serif;fill:#334155}
+ .flowCode{font:12px Consolas,monospace;fill:#475569}.step{font:700 13px Arial,sans-serif;fill:#fff}
+ </style>
+</defs>
+<rect width="1900" height="1180" fill="#f8fafc"/>
+<text x="950" y="62" text-anchor="middle" class="title">Network Protocols and the End-to-End API Request Journey</text>
+<text x="950" y="96" text-anchor="middle" class="subtitle">Protocol families, network infrastructure, addressing, security and how a request reaches a backend application</text>
+<rect x="38" y="140" width="815" height="675" rx="28" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="445" y="175" text-anchor="middle" class="panel">Network Protocol Families</text>
+<path d="M445 475 L390 322 M445 475 L500 322 M445 475 L355 450 M445 475 L535 450 M445 475 L355 615 M445 475 L535 615 M445 530 L465 725" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="340" y="420" width="210" height="115" rx="20" fill="#eef2f7" stroke="#475569" stroke-width="3"/>
+<text x="445" y="463" text-anchor="middle" class="hDark">NETWORK</text><text x="445" y="493" text-anchor="middle" class="hDark">PROTOCOLS</text>
+<rect x="75" y="190" width="315" height="132" rx="16" fill="#d9efff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="232.5" y="219" text-anchor="middle" class="h">Core Communication</text>
+    <text x="232.5" y="248" text-anchor="middle" class="body"><tspan x="232.5" dy="0">IP • MAC • TCP • UDP • ARP</tspan><tspan x="232.5" dy="22">Addressing, transport and local</tspan><tspan x="232.5" dy="22">address resolution</tspan></text><rect x="500" y="190" width="315" height="132" rx="16" fill="#d8f7ed" stroke="#10b981" stroke-width="2"/>
+    <text x="657.5" y="219" text-anchor="middle" class="h">Network Services</text>
+    <text x="657.5" y="248" text-anchor="middle" class="body"><tspan x="657.5" dy="0">DHCP – IP configuration</tspan><tspan x="657.5" dy="22">DNS – name-to-IP resolution</tspan><tspan x="657.5" dy="22">NTP – clock synchronization</tspan></text><rect x="65" y="385" width="290" height="128" rx="16" fill="#fff0c9" stroke="#f59e0b" stroke-width="2"/>
+    <text x="210" y="414" text-anchor="middle" class="h">Web Browsing</text>
+    <text x="210" y="443" text-anchor="middle" class="body"><tspan x="210" dy="0">HTTP – request / response</tspan><tspan x="210" dy="22">HTTPS – HTTP protected by TLS</tspan><tspan x="210" dy="22">TLS – encryption and identity</tspan></text><rect x="535" y="385" width="280" height="128" rx="16" fill="#fce0eb" stroke="#ec4899" stroke-width="2"/>
+    <text x="675" y="414" text-anchor="middle" class="h">File Transfer</text>
+    <text x="675" y="443" text-anchor="middle" class="body"><tspan x="675" dy="0">FTP – standard file transfer</tspan><tspan x="675" dy="22">TFTP – simple transfer</tspan><tspan x="675" dy="22">SFTP – secure transfer over SSH</tspan></text><rect x="75" y="590" width="280" height="115" rx="16" fill="#f0e0ff" stroke="#a855f7" stroke-width="2"/>
+    <text x="215" y="619" text-anchor="middle" class="h">Email</text>
+    <text x="215" y="648" text-anchor="middle" class="body"><tspan x="215" dy="0">SMTP – sending mail</tspan><tspan x="215" dy="22">POP3 – retrieving mail</tspan><tspan x="215" dy="22">IMAP – synchronized mail access</tspan></text><rect x="535" y="590" width="280" height="115" rx="16" fill="#d9f8f4" stroke="#0d9488" stroke-width="2"/>
+    <text x="675" y="619" text-anchor="middle" class="h">Remote Access &amp; Management</text>
+    <text x="675" y="648" text-anchor="middle" class="body"><tspan x="675" dy="0">SSH – secure remote shell</tspan><tspan x="675" dy="22">Telnet – legacy, unencrypted</tspan><tspan x="675" dy="22">SNMP – monitor network devices</tspan></text><rect x="310" y="725" width="310" height="78" rx="16" fill="#ffead2" stroke="#f97316" stroke-width="2"/>
+    <text x="465" y="754" text-anchor="middle" class="h">Routing Protocols</text>
+    <text x="465" y="783" text-anchor="middle" class="body"><tspan x="465" dy="0">RIP • OSPF • BGP – route selection</tspan></text><rect x="875" y="140" width="985" height="675" rx="28" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="1367" y="175" text-anchor="middle" class="panel">From Applications Down to Network Infrastructure</text>
+<rect x="900" y="205" width="180" height="82" rx="14" fill="#f4d7ff" stroke="#a855f7" stroke-width="2"/>
+ <text x="990" y="236" text-anchor="middle" class="hDark">Applications</text>
+ <text x="990" y="261" text-anchor="middle" class="smallDark">What you use</text><rect x="1090" y="205" width="115.83333333333333" height="82" rx="12" fill="#f4d7ff" stroke="#a855f7" stroke-width="1.7"/>
+  <text x="1147.9166666666667" y="236" text-anchor="middle" class="cellHead">Web</text>
+  <text x="1147.9166666666667" y="261" text-anchor="middle" class="smallDark">HTTP / HTTPS</text><rect x="1212.8333333333333" y="205" width="115.83333333333333" height="82" rx="12" fill="#f4d7ff" stroke="#a855f7" stroke-width="1.7"/>
+  <text x="1270.75" y="236" text-anchor="middle" class="cellHead">Streaming</text>
+  <text x="1270.75" y="261" text-anchor="middle" class="smallDark">HTTP / QUIC</text><rect x="1335.6666666666667" y="205" width="115.83333333333333" height="82" rx="12" fill="#f4d7ff" stroke="#a855f7" stroke-width="1.7"/>
+  <text x="1393.5833333333335" y="236" text-anchor="middle" class="cellHead">Real-time chat</text>
+  <text x="1393.5833333333335" y="261" text-anchor="middle" class="smallDark">WebSocket</text><rect x="1458.5" y="205" width="115.83333333333333" height="82" rx="12" fill="#f4d7ff" stroke="#a855f7" stroke-width="1.7"/>
+  <text x="1516.4166666666667" y="236" text-anchor="middle" class="cellHead">API / services</text>
+  <text x="1516.4166666666667" y="261" text-anchor="middle" class="smallDark">REST / gRPC</text><rect x="1581.3333333333333" y="205" width="115.83333333333333" height="82" rx="12" fill="#f4d7ff" stroke="#a855f7" stroke-width="1.7"/>
+  <text x="1639.25" y="236" text-anchor="middle" class="cellHead">Databases</text>
+  <text x="1639.25" y="261" text-anchor="middle" class="smallDark">TCP clients</text><rect x="1704.1666666666665" y="205" width="115.83333333333333" height="82" rx="12" fill="#f4d7ff" stroke="#a855f7" stroke-width="1.7"/>
+  <text x="1762.0833333333333" y="236" text-anchor="middle" class="cellHead">Cloud platforms</text>
+  <text x="1762.0833333333333" y="261" text-anchor="middle" class="smallDark">VPC / private nets</text><rect x="900" y="300" width="180" height="82" rx="14" fill="#fff0c9" stroke="#f59e0b" stroke-width="2"/>
+ <text x="990" y="331" text-anchor="middle" class="hDark">Protocols</text>
+ <text x="990" y="356" text-anchor="middle" class="smallDark">How they talk</text><rect x="1090" y="300" width="115.83333333333333" height="82" rx="12" fill="#fff0c9" stroke="#f59e0b" stroke-width="1.7"/>
+  <text x="1147.9166666666667" y="331" text-anchor="middle" class="cellHead">HTTP/1.1</text>
+  <text x="1147.9166666666667" y="356" text-anchor="middle" class="smallDark">Persistent connections</text><rect x="1212.8333333333333" y="300" width="115.83333333333333" height="82" rx="12" fill="#fff0c9" stroke="#f59e0b" stroke-width="1.7"/>
+  <text x="1270.75" y="331" text-anchor="middle" class="cellHead">HTTP/2</text>
+  <text x="1270.75" y="356" text-anchor="middle" class="smallDark">Multiplexing, HPACK</text><rect x="1335.6666666666667" y="300" width="115.83333333333333" height="82" rx="12" fill="#fff0c9" stroke="#f59e0b" stroke-width="1.7"/>
+  <text x="1393.5833333333335" y="331" text-anchor="middle" class="cellHead">HTTP/3</text>
+  <text x="1393.5833333333335" y="356" text-anchor="middle" class="smallDark">QUIC over UDP</text><rect x="1458.5" y="300" width="115.83333333333333" height="82" rx="12" fill="#fff0c9" stroke="#f59e0b" stroke-width="1.7"/>
+  <text x="1516.4166666666667" y="331" text-anchor="middle" class="cellHead">DNS</text>
+  <text x="1516.4166666666667" y="356" text-anchor="middle" class="smallDark">Name → IP</text><rect x="1581.3333333333333" y="300" width="115.83333333333333" height="82" rx="12" fill="#fff0c9" stroke="#f59e0b" stroke-width="1.7"/>
+  <text x="1639.25" y="331" text-anchor="middle" class="cellHead">TLS</text>
+  <text x="1639.25" y="356" text-anchor="middle" class="smallDark">Encryption, identity</text><rect x="1704.1666666666665" y="300" width="115.83333333333333" height="82" rx="12" fill="#fff0c9" stroke="#f59e0b" stroke-width="1.7"/>
+  <text x="1762.0833333333333" y="331" text-anchor="middle" class="cellHead">TCP / UDP</text>
+  <text x="1762.0833333333333" y="356" text-anchor="middle" class="smallDark">Reliable / datagrams</text><rect x="900" y="395" width="180" height="82" rx="14" fill="#d8f7ed" stroke="#10b981" stroke-width="2"/>
+ <text x="990" y="426" text-anchor="middle" class="hDark">Network infrastructure</text>
+ <text x="990" y="451" text-anchor="middle" class="smallDark">How data moves</text><rect x="1090" y="395" width="115.83333333333333" height="82" rx="12" fill="#d8f7ed" stroke="#10b981" stroke-width="1.7"/>
+  <text x="1147.9166666666667" y="426" text-anchor="middle" class="cellHead">Client</text>
+  <text x="1147.9166666666667" y="451" text-anchor="middle" class="smallDark">Creates request</text><rect x="1212.8333333333333" y="395" width="115.83333333333333" height="82" rx="12" fill="#d8f7ed" stroke="#10b981" stroke-width="1.7"/>
+  <text x="1270.75" y="426" text-anchor="middle" class="cellHead">Switch</text>
+  <text x="1270.75" y="451" text-anchor="middle" class="smallDark">Layer 2 forwarding</text><rect x="1335.6666666666667" y="395" width="115.83333333333333" height="82" rx="12" fill="#d8f7ed" stroke="#10b981" stroke-width="1.7"/>
+  <text x="1393.5833333333335" y="426" text-anchor="middle" class="cellHead">Router</text>
+  <text x="1393.5833333333335" y="451" text-anchor="middle" class="smallDark">Layer 3 routing</text><rect x="1458.5" y="395" width="115.83333333333333" height="82" rx="12" fill="#d8f7ed" stroke="#10b981" stroke-width="1.7"/>
+  <text x="1516.4166666666667" y="426" text-anchor="middle" class="cellHead">Firewall</text>
+  <text x="1516.4166666666667" y="451" text-anchor="middle" class="smallDark">Traffic rules</text><rect x="1581.3333333333333" y="395" width="115.83333333333333" height="82" rx="12" fill="#d8f7ed" stroke="#10b981" stroke-width="1.7"/>
+  <text x="1639.25" y="426" text-anchor="middle" class="cellHead">Load balancer</text>
+  <text x="1639.25" y="451" text-anchor="middle" class="smallDark">Distributes traffic</text><rect x="1704.1666666666665" y="395" width="115.83333333333333" height="82" rx="12" fill="#d8f7ed" stroke="#10b981" stroke-width="1.7"/>
+  <text x="1762.0833333333333" y="426" text-anchor="middle" class="cellHead">Server</text>
+  <text x="1762.0833333333333" y="451" text-anchor="middle" class="smallDark">Runs service</text><rect x="900" y="490" width="180" height="82" rx="14" fill="#d9efff" stroke="#3b82f6" stroke-width="2"/>
+ <text x="990" y="521" text-anchor="middle" class="hDark">Addressing &amp; identity</text>
+ <text x="990" y="546" text-anchor="middle" class="smallDark">Who / where</text><rect x="1090" y="490" width="115.83333333333333" height="82" rx="12" fill="#d9efff" stroke="#3b82f6" stroke-width="1.7"/>
+  <text x="1147.9166666666667" y="521" text-anchor="middle" class="cellHead">MAC address</text>
+  <text x="1147.9166666666667" y="546" text-anchor="middle" class="smallDark">Local-link identity</text><rect x="1212.8333333333333" y="490" width="115.83333333333333" height="82" rx="12" fill="#d9efff" stroke="#3b82f6" stroke-width="1.7"/>
+  <text x="1270.75" y="521" text-anchor="middle" class="cellHead">IP address</text>
+  <text x="1270.75" y="546" text-anchor="middle" class="smallDark">IPv4 / IPv6</text><rect x="1335.6666666666667" y="490" width="115.83333333333333" height="82" rx="12" fill="#d9efff" stroke="#3b82f6" stroke-width="1.7"/>
+  <text x="1393.5833333333335" y="521" text-anchor="middle" class="cellHead">Subnet / CIDR</text>
+  <text x="1393.5833333333335" y="546" text-anchor="middle" class="smallDark">Network boundary</text><rect x="1458.5" y="490" width="115.83333333333333" height="82" rx="12" fill="#d9efff" stroke="#3b82f6" stroke-width="1.7"/>
+  <text x="1516.4166666666667" y="521" text-anchor="middle" class="cellHead">Gateway</text>
+  <text x="1516.4166666666667" y="546" text-anchor="middle" class="smallDark">Next-hop router</text><rect x="1581.3333333333333" y="490" width="115.83333333333333" height="82" rx="12" fill="#d9efff" stroke="#3b82f6" stroke-width="1.7"/>
+  <text x="1639.25" y="521" text-anchor="middle" class="cellHead">Ports</text>
+  <text x="1639.25" y="546" text-anchor="middle" class="smallDark">Application endpoint</text><rect x="1704.1666666666665" y="490" width="115.83333333333333" height="82" rx="12" fill="#d9efff" stroke="#3b82f6" stroke-width="1.7"/>
+  <text x="1762.0833333333333" y="521" text-anchor="middle" class="cellHead">DNS records</text>
+  <text x="1762.0833333333333" y="546" text-anchor="middle" class="smallDark">A, AAAA, CNAME</text><rect x="900" y="585" width="180" height="82" rx="14" fill="#e6e2ff" stroke="#6366f1" stroke-width="2"/>
+ <text x="990" y="616" text-anchor="middle" class="hDark">Control &amp; management</text>
+ <text x="990" y="641" text-anchor="middle" class="smallDark">How it is organized</text><rect x="1090" y="585" width="115.83333333333333" height="82" rx="12" fill="#e6e2ff" stroke="#6366f1" stroke-width="1.7"/>
+  <text x="1147.9166666666667" y="616" text-anchor="middle" class="cellHead">DHCP</text>
+  <text x="1147.9166666666667" y="641" text-anchor="middle" class="smallDark">Automatic config</text><rect x="1212.8333333333333" y="585" width="115.83333333333333" height="82" rx="12" fill="#e6e2ff" stroke="#6366f1" stroke-width="1.7"/>
+  <text x="1270.75" y="616" text-anchor="middle" class="cellHead">VLAN</text>
+  <text x="1270.75" y="641" text-anchor="middle" class="smallDark">Segmentation</text><rect x="1335.6666666666667" y="585" width="115.83333333333333" height="82" rx="12" fill="#e6e2ff" stroke="#6366f1" stroke-width="1.7"/>
+  <text x="1393.5833333333335" y="616" text-anchor="middle" class="cellHead">STP</text>
+  <text x="1393.5833333333335" y="641" text-anchor="middle" class="smallDark">Prevent loops</text><rect x="1458.5" y="585" width="115.83333333333333" height="82" rx="12" fill="#e6e2ff" stroke="#6366f1" stroke-width="1.7"/>
+  <text x="1516.4166666666667" y="616" text-anchor="middle" class="cellHead">Routing</text>
+  <text x="1516.4166666666667" y="641" text-anchor="middle" class="smallDark">Static / dynamic</text><rect x="1581.3333333333333" y="585" width="115.83333333333333" height="82" rx="12" fill="#e6e2ff" stroke="#6366f1" stroke-width="1.7"/>
+  <text x="1639.25" y="616" text-anchor="middle" class="cellHead">OSPF</text>
+  <text x="1639.25" y="641" text-anchor="middle" class="smallDark">Inside networks</text><rect x="1704.1666666666665" y="585" width="115.83333333333333" height="82" rx="12" fill="#e6e2ff" stroke="#6366f1" stroke-width="1.7"/>
+  <text x="1762.0833333333333" y="616" text-anchor="middle" class="cellHead">BGP</text>
+  <text x="1762.0833333333333" y="641" text-anchor="middle" class="smallDark">Between networks</text><rect x="900" y="680" width="180" height="82" rx="14" fill="#ffe0e8" stroke="#e11d48" stroke-width="2"/>
+ <text x="990" y="711" text-anchor="middle" class="hDark">Security</text>
+ <text x="990" y="736" text-anchor="middle" class="smallDark">How it is protected</text><rect x="1090" y="680" width="115.83333333333333" height="82" rx="12" fill="#ffe0e8" stroke="#e11d48" stroke-width="1.7"/>
+  <text x="1147.9166666666667" y="711" text-anchor="middle" class="cellHead">TLS / SSL</text>
+  <text x="1147.9166666666667" y="736" text-anchor="middle" class="smallDark">Encryption in transit</text><rect x="1212.8333333333333" y="680" width="115.83333333333333" height="82" rx="12" fill="#ffe0e8" stroke="#e11d48" stroke-width="1.7"/>
+  <text x="1270.75" y="711" text-anchor="middle" class="cellHead">Certificates</text>
+  <text x="1270.75" y="736" text-anchor="middle" class="smallDark">Verify identity</text><rect x="1335.6666666666667" y="680" width="115.83333333333333" height="82" rx="12" fill="#ffe0e8" stroke="#e11d48" stroke-width="1.7"/>
+  <text x="1393.5833333333335" y="711" text-anchor="middle" class="cellHead">Firewall / ACL</text>
+  <text x="1393.5833333333335" y="736" text-anchor="middle" class="smallDark">Allow / block</text><rect x="1458.5" y="680" width="115.83333333333333" height="82" rx="12" fill="#ffe0e8" stroke="#e11d48" stroke-width="1.7"/>
+  <text x="1516.4166666666667" y="711" text-anchor="middle" class="cellHead">VPN / IPsec</text>
+  <text x="1516.4166666666667" y="736" text-anchor="middle" class="smallDark">Secure tunnels</text><rect x="1581.3333333333333" y="680" width="115.83333333333333" height="82" rx="12" fill="#ffe0e8" stroke="#e11d48" stroke-width="1.7"/>
+  <text x="1639.25" y="711" text-anchor="middle" class="cellHead">NAT</text>
+  <text x="1639.25" y="736" text-anchor="middle" class="smallDark">Address translation</text><rect x="1704.1666666666665" y="680" width="115.83333333333333" height="82" rx="12" fill="#ffe0e8" stroke="#e11d48" stroke-width="1.7"/>
+  <text x="1762.0833333333333" y="711" text-anchor="middle" class="cellHead">Network policy</text>
+  <text x="1762.0833333333333" y="736" text-anchor="middle" class="smallDark">Restrict access</text>
+<rect x="38" y="845" width="1822" height="300" rx="28" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="949" y="890" text-anchor="middle" class="panel">How a Request Travels: Client → Network → Backend → Response</text>
+<rect x="78" y="930" width="166" height="190" rx="18" fill="#e0f2fe" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="101" cy="955" r="15" fill="#334155"/><text x="101" y="961" text-anchor="middle" class="step">1</text>
+ <text x="161" y="991" text-anchor="middle" class="flowHead">Client</text>
+ <text x="161" y="1037" text-anchor="middle" class="flowBody">Builds request</text>
+ <text x="161" y="1074" text-anchor="middle" class="flowCode">GET /users/42</text><path d="M246 1025 H254" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="258" y="930" width="166" height="190" rx="18" fill="#f1f5f9" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="281" cy="955" r="15" fill="#334155"/><text x="281" y="961" text-anchor="middle" class="step">2</text>
+ <text x="341" y="991" text-anchor="middle" class="flowHead">DNS</text>
+ <text x="341" y="1037" text-anchor="middle" class="flowBody">Resolves name</text>
+ <text x="341" y="1074" text-anchor="middle" class="flowCode">api.example.com → IP</text><path d="M426 1025 H434" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="438" y="930" width="166" height="190" rx="18" fill="#e0e7ff" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="461" cy="955" r="15" fill="#334155"/><text x="461" y="961" text-anchor="middle" class="step">3</text>
+ <text x="521" y="991" text-anchor="middle" class="flowHead">IP routing</text>
+ <text x="521" y="1037" text-anchor="middle" class="flowBody">Finds a route</text>
+ <text x="521" y="1074" text-anchor="middle" class="flowCode">Gateway / routers</text><path d="M606 1025 H614" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="618" y="930" width="166" height="190" rx="18" fill="#dcfce7" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="641" cy="955" r="15" fill="#334155"/><text x="641" y="961" text-anchor="middle" class="step">4</text>
+ <text x="701" y="991" text-anchor="middle" class="flowHead">Transport</text>
+ <text x="701" y="1037" text-anchor="middle" class="flowBody">Carries data</text>
+ <text x="701" y="1074" text-anchor="middle" class="flowCode">TCP or QUIC</text><path d="M786 1025 H794" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="798" y="930" width="166" height="190" rx="18" fill="#dbeafe" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="821" cy="955" r="15" fill="#334155"/><text x="821" y="961" text-anchor="middle" class="step">5</text>
+ <text x="881" y="991" text-anchor="middle" class="flowHead">TLS</text>
+ <text x="881" y="1037" text-anchor="middle" class="flowBody">Secures channel</text>
+ <text x="881" y="1074" text-anchor="middle" class="flowCode">HTTPS handshake</text><path d="M966 1025 H974" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="978" y="930" width="166" height="190" rx="18" fill="#fff7ed" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="1001" cy="955" r="15" fill="#334155"/><text x="1001" y="961" text-anchor="middle" class="step">6</text>
+ <text x="1061" y="991" text-anchor="middle" class="flowHead">HTTP</text>
+ <text x="1061" y="1037" text-anchor="middle" class="flowBody">Message exchange</text>
+ <text x="1061" y="1074" text-anchor="middle" class="flowCode">Method / headers / body</text><path d="M1146 1025 H1154" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="1158" y="930" width="166" height="190" rx="18" fill="#fce7f3" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="1181" cy="955" r="15" fill="#334155"/><text x="1181" y="961" text-anchor="middle" class="step">7</text>
+ <text x="1241" y="991" text-anchor="middle" class="flowHead">REST</text>
+ <text x="1241" y="1037" text-anchor="middle" class="flowBody">Resource semantics</text>
+ <text x="1241" y="1074" text-anchor="middle" class="flowCode">/users + GET</text><path d="M1326 1025 H1334" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="1338" y="930" width="166" height="190" rx="18" fill="#f3e8ff" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="1361" cy="955" r="15" fill="#334155"/><text x="1361" y="961" text-anchor="middle" class="step">8</text>
+ <text x="1421" y="991" text-anchor="middle" class="flowHead">FastAPI</text>
+ <text x="1421" y="1037" text-anchor="middle" class="flowBody">Runs endpoint</text>
+ <text x="1421" y="1074" text-anchor="middle" class="flowCode">Validate + business logic</text><path d="M1506 1025 H1514" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="1518" y="930" width="166" height="190" rx="18" fill="#e2e8f0" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="1541" cy="955" r="15" fill="#334155"/><text x="1541" y="961" text-anchor="middle" class="step">9</text>
+ <text x="1601" y="991" text-anchor="middle" class="flowHead">Database / service</text>
+ <text x="1601" y="1037" text-anchor="middle" class="flowBody">Fetches data</text>
+ <text x="1601" y="1074" text-anchor="middle" class="flowCode">SQLAlchemy / service call</text><path d="M1686 1025 H1694" stroke="#334155" stroke-width="3" marker-end="url(#arr)"/><rect x="1698" y="930" width="166" height="190" rx="18" fill="#dbeafe" stroke="#64748b" stroke-width="1.7"/>
+ <circle cx="1721" cy="955" r="15" fill="#334155"/><text x="1721" y="961" text-anchor="middle" class="step">10</text>
+ <text x="1781" y="991" text-anchor="middle" class="flowHead">Response</text>
+ <text x="1781" y="1037" text-anchor="middle" class="flowBody">Returns result</text>
+ <text x="1781" y="1074" text-anchor="middle" class="flowCode">Status + headers + JSON</text>
+<text x="949" y="1168" text-anchor="middle" class="subtitle">The journey is conceptual: DNS, routing, transport and TLS establish connectivity; HTTP carries the request; REST defines resource semantics; FastAPI executes application logic.</text>
+</svg>

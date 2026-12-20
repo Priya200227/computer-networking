@@ -207,6 +207,16 @@ These concepts connect networking fundamentals with the way modern backend appli
 
 ---
 
+## Networking and Protocol Overview
+
+The diagrams below provide two complementary ways to revise the concepts: the first groups common network protocols and traces a request to a backend; the second maps the layers from addressing and transport through HTTP, REST and FastAPI, including typical failure points.
+
+![Network protocols and end-to-end API request journey](./assets/network-protocols-and-application-flow.svg)
+
+![Networking to FastAPI layered revision map](./assets/networking-to-fastapi-layer-map.svg)
+
+---
+
 ## How the Concepts Connect
 
 Networking concepts are easier to understand when viewed as one complete application workflow.
