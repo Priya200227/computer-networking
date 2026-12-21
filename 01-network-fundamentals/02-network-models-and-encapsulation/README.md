@@ -58,6 +58,26 @@ The **Open Systems Interconnection (OSI) model** is a seven-layer reference mode
 > - Top to bottom: Data moves towards transmission.
 > - Bottom to top: Received data moves towards the application.
 
+### OSI Layer Mnemonic
+
+Use this sentence to remember the seven OSI layers **from top to bottom (Layer 7 to Layer 1)**:
+
+> **All People Should Try New Domino's Pizza**
+
+| Word | OSI layer | Layer number |
+|---|---|---:|
+| **A**ll | Application | 7 |
+| **P**eople | Presentation | 6 |
+| **S**hould | Session | 5 |
+| **T**ry | Transport | 4 |
+| **N**ew | Network | 3 |
+| **D**omino's | Data Link | 2 |
+| **P**izza | Physical | 1 |
+
+**Remember:** The mnemonic runs from Application down to Physical. When data is received, it travels in the reverse direction during decapsulation.
+
+---
+
 ## 3. The TCP/IP Model
 
 The **TCP/IP model** describes the protocol architecture used by the Internet.
