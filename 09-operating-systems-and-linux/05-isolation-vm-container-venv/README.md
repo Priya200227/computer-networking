@@ -1,4 +1,4 @@
-# 05 — Virtual Machine vs Container vs Python Virtual Environment
+# 05 - Virtual Machine vs Container vs Python Virtual Environment
 
 ![Three distinct isolation layers](../assets/05-vm-container-venv.svg)
 
@@ -57,7 +57,7 @@ It helps avoid dependency conflicts, e.g. one project using one version of FastA
 
 ## 5. How they can be nested
 
-A developer laptop can host a VM. Inside that VM, Docker can run containers. One container can run a Python application that uses a venv—or, more commonly, the container image itself provides the application's isolated Python dependency set and a venv may be unnecessary.
+A developer laptop can host a VM. Inside that VM, Docker can run containers. One container can run a Python application that uses a venv-or, more commonly, the container image itself provides the application's isolated Python dependency set and a venv may be unnecessary.
 
 The layers solve different problems:
 - VM: which OS/kernel environment?
