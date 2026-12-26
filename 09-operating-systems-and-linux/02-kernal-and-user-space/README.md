@@ -64,4 +64,3 @@ On Linux, `strace` can show system calls made by a process. It may not be instal
 1. Why is user mode not allowed to issue privileged device instructions?
 2. Does a Python function call always equal one system call?
 3. What is the difference between a library API and the kernel system-call interface?
-
