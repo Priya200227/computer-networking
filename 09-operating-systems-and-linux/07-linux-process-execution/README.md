@@ -1,4 +1,6 @@
-# 07 — Linux Process Execution: Shell, fork and exec
+# 07 - Linux Process Execution: Shell, fork and exec
+
+[← Back to Operating Systems and Linux Repository](https://github.com/Priya200227/computer-networking/tree/main/09-operating-systems-and-linux)
 
 ![Process creation and execution lifecycle](../assets/07-linux-process-lifecycle.svg)
 
@@ -51,7 +53,7 @@ ps -ef | grep '[s]leep'
 - `&` starts a command asynchronously in the shell.
 - `pstree` shows parent/child relationships when installed.
 
-## 5. Zombie and orphan — only the operational distinction
+## 5. Zombie and orphan - only the operational distinction
 
 A child that exits while its parent has not yet collected its termination status can remain as a **zombie**: it has terminated, but a small process-table entry remains until reaped. An **orphan** is a still-running process whose parent has exited; it is adopted/re-parented by an appropriate system process (details depend on init/subreaper configuration).
 
