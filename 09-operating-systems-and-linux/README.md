@@ -1,6 +1,6 @@
-# Phase 1 - Operating Systems and Linux
+# Operating Systems and Linux
 
-A practical systems-foundation module for understanding how applications execute, receive configuration, and use machine resources. The aim is conceptual fluency for Python, APIs, data engineering and Docker-not kernel development.
+A practical systems-foundation module for understanding how applications run, get configured, and use machine resources. The aim is conceptual fluency for Python, APIs, data engineering, and Docker-not kernel development.
 
 ## Learning sequence
 
@@ -16,11 +16,7 @@ A practical systems-foundation module for understanding how applications execute
 
 ## The mental model
 
-Applications run as processes. A process executes one or more threads in its own virtual address space. User-space code requests privileged services through system calls. The kernel schedules execution and mediates memory, files, devices and networking. The shell and service manager provide the environment and arguments used when a process starts.
-
-## Scope boundary
-
-This phase does **not** require deep study of CPU scheduling algorithms, page-replacement algorithms, kernel modules, device-driver development, hypervisor internals, cgroups internals or namespace implementation. Learn what these mechanisms accomplish and revisit implementation details only when a project requires them.
+Applications run as processes. A process executes one or more threads in its own virtual address space. User-space code requests privileged services through system calls. The kernel schedules execution and mediates memory, files, devices, and networking. The shell and service manager provide the environment and arguments a process uses when it starts.
 
 ## Related repositories - keep concepts in the right place
 
@@ -28,12 +24,3 @@ This phase does **not** require deep study of CPU scheduling algorithms, page-re
 - [docker](https://github.com/Priya200227/docker): keep Docker/container implementation, images, networking and volumes there. This OS module only explains the distinction between containers and VMs.
 - [computer-networking](https://github.com/Priya200227/computer-networking): keep networking concepts there. OS networking internals are out of scope here.
 - [api-and-backend-development](https://github.com/Priya200227/api-and-backend-development): do not put general OS notes inside the API/FastAPI learning sequence.
-
-## Diagrams
-
-All diagrams are in `assets/` and are linked from the topic READMEs. They are authored SVGs and can be viewed directly in GitHub.
-
-## Study method
-
-For each topic, explain it aloud, inspect the diagram, then run the small Linux/Python command examples where provided. Do not memorize lists without being able to trace what happens when a Python API starts, reads a configuration variable, creates a thread, or runs inside a container.
-
