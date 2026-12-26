@@ -1,6 +1,6 @@
-# Phase 1 — Operating Systems and Linux
+# Phase 1 - Operating Systems and Linux
 
-A practical systems-foundation module for understanding how applications execute, receive configuration, and use machine resources. The aim is conceptual fluency for Python, APIs, data engineering and Docker—not kernel development.
+A practical systems-foundation module for understanding how applications execute, receive configuration, and use machine resources. The aim is conceptual fluency for Python, APIs, data engineering and Docker-not kernel development.
 
 ## Learning sequence
 
@@ -22,7 +22,7 @@ Applications run as processes. A process executes one or more threads in its own
 
 This phase does **not** require deep study of CPU scheduling algorithms, page-replacement algorithms, kernel modules, device-driver development, hypervisor internals, cgroups internals or namespace implementation. Learn what these mechanisms accomplish and revisit implementation details only when a project requires them.
 
-## Related repositories — keep concepts in the right place
+## Related repositories - keep concepts in the right place
 
 - [python-learning](https://github.com/Priya200227/python-learning): your existing `12_environment_variables_&_secrets` section should remain the detailed Python-focused home for environment variables. Add a link from this OS module rather than copying that section.
 - [docker](https://github.com/Priya200227/docker): keep Docker/container implementation, images, networking and volumes there. This OS module only explains the distinction between containers and VMs.
