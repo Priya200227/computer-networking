@@ -1,5 +1,9 @@
 # 01 - Operating System
 
+[← Back to Operating Systems and Linux Repository](https://github.com/Priya200227/computer-networking/tree/main/09-operating-systems-and-linux)
+
+![Operating system resource-management view](../assets/01-os-overview.svg)
+
 ## 1. What problem does an OS solve?
 
 An operating system is the privileged software layer that coordinates access to hardware and exposes stable abstractions to applications. Applications should not need to know the details of a particular SSD controller, network adapter, memory controller or CPU scheduling policy.
@@ -21,8 +25,6 @@ Suppose a Python service executes `open("config.json")`:
 5. The result or an error is returned to the process.
 
 The key point is that the application asks for an operation; the kernel mediates access and enforces rules. The application does not directly operate the storage controller.
-
-![Operating system resource-management view](../assets/01-os-overview.svg)
 
 ## 3. Major responsibilities
 
