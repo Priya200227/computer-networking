@@ -49,7 +49,8 @@ Use locks, queues, immutable data, or other deliberate coordination mechanisms. 
 | State sharing | Explicit | Convenient but must be synchronized |
 | Common use | Service workers, process pools, isolation | I/O concurrency, parallel work where runtime permits |
 
-Python note: CPython's traditional GIL limits simultaneous execution of Python bytecode in threads within one interpreter build, but threads remain useful for I/O-bound concurrency. Multiprocessing uses separate processes. Python implementations/build configurations can differ; do not reduce the general OS thread model to the GIL.
+> [!NOTE]
+> CPython's traditional GIL limits simultaneous execution of Python bytecode in threads within one interpreter build, but threads remain useful for I/O-bound concurrency. Multiprocessing uses separate processes. Python implementations/build configurations can differ; do not reduce the general OS thread model to the GIL.
 
 ## 5. Observe processes and threads on Linux
 
