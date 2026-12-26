@@ -1,4 +1,4 @@
-# 06 — Python Virtual Environments
+# 06 - Python Virtual Environments
 
 ![Activation and interpreter selection flow](../assets/06-python-runtime.svg)
 
