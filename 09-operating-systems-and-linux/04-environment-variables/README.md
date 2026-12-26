@@ -1,4 +1,6 @@
-# 04 — Environment Variables
+# 04 - Environment Variables
+
+[← Back to Operating Systems and Linux Repository](https://github.com/Priya200227/computer-networking/tree/main/09-operating-systems-and-linux)
 
 ![Environment inheritance across process creation](../assets/04-environment-variables.svg)
 
@@ -75,4 +77,3 @@ Good practice:
 ## 6. Existing notes
 
 Your Python-specific detailed home is [`python-learning/12_environment_variables_&_secrets`](https://github.com/Priya200227/python-learning/tree/main/12_environment_variables_&_secrets). Keep language/API examples there; use this page for the OS process-inheritance model.
-
