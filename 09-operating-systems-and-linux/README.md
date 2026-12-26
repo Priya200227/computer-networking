@@ -2,6 +2,8 @@
 
 A practical systems-foundation module for understanding how applications run, get configured, and use machine resources. The aim is conceptual fluency for Python, APIs, data engineering, and Docker-not kernel development.
 
+[← Back to `Computer Networking Repository](https://github.com/Priya200227/computer-networking)
+
 ## Learning sequence
 
 | Order | Concept | Why it matters |
