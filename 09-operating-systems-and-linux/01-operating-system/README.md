@@ -1,6 +1,4 @@
-# 01 — Operating System
-
-![Operating system resource-management view](../assets/01-os-overview.svg)
+# 01 - Operating System
 
 ## 1. What problem does an OS solve?
 
@@ -23,6 +21,8 @@ Suppose a Python service executes `open("config.json")`:
 5. The result or an error is returned to the process.
 
 The key point is that the application asks for an operation; the kernel mediates access and enforces rules. The application does not directly operate the storage controller.
+
+![Operating system resource-management view](../assets/01-os-overview.svg)
 
 ## 3. Major responsibilities
 
@@ -61,6 +61,4 @@ These commands expose different OS views; they do not themselves represent the k
 1. Why does a Python application use an OS interface instead of directly reading sectors from a disk?
 2. What is the difference between an OS and a kernel?
 3. When two unrelated applications run, which layer prevents one from freely overwriting the other's memory?
-
-**Scope:** Understand the role and abstractions. You do not need to study scheduler algorithms or memory-management implementation at this stage.
 
