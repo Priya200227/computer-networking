@@ -1,5 +1,7 @@
 # 06 - Python Virtual Environments
 
+[← Back to Operating Systems and Linux Repository](https://github.com/Priya200227/computer-networking/tree/main/09-operating-systems-and-linux)
+
 ![Activation and interpreter selection flow](../assets/06-python-runtime.svg)
 
 ## 1. Why a venv exists
