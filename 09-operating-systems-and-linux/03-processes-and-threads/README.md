@@ -1,4 +1,6 @@
-# 03 — Processes and Threads
+# 03 - Processes and Threads
+
+[← Back to Operating Systems and Linux Repository](https://github.com/Priya200227/computer-networking/tree/main/09-operating-systems-and-linux)
 
 ![Process address spaces and thread state](../assets/03-process-thread.svg)
 
@@ -24,7 +26,7 @@ A program can have multiple process instances. One process can have multiple thr
 
 The table is a useful conceptual model; exact OS data structures and semantics vary.
 
-## 3. Why threads share memory—and why that is dangerous
+## 3. Why threads share memory-and why that is dangerous
 
 Threads in one process can exchange data through shared objects without serializing and sending messages to a separate process. This can reduce communication overhead.
 
