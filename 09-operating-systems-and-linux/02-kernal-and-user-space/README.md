@@ -1,4 +1,6 @@
-# 02 — Kernel and User Space
+# 02 - Kernel and User Space
+
+[← Back to Operating Systems and Linux Repository](https://github.com/Priya200227/computer-networking/tree/main/09-operating-systems-and-linux)
 
 ![Privilege boundary and system-call path](../assets/02-kernel-user-space.svg)
 
